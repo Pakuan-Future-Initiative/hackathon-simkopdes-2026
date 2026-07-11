@@ -1,0 +1,94 @@
+{
+  "template_id": "poster_produk_promo_ig_story",
+  "template_name": "Promo Produk (Instagram Story)",
+  "category": "Sosial Media",
+  "subcategory": "Instagram Story",
+  "description": "Poster promo produk unggulan koperasi untuk Instagram Story, dengan foto produk yang bisa diganti dan harga yang otomatis ikut produk yang dipilih.",
+  "svg_asset": "assets/templates/poster_produk_promo_ig_story.svg",
+  "thumbnail_asset": "assets/templates/thumbnails/poster_produk_promo_ig_story.png",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "orientation": "portrait",
+    "output_size_label": "Instagram Story (1080x1920)"
+  },
+  "theme": {
+    "primary_color": "#0F766E"
+  },
+  "fields": [
+    {
+      "key": "ik_nama_koperasi",
+      "label": "Nama Koperasi",
+      "placeholder": "{{ik_nama_koperasi}}",
+      "tag": "ik_nama_koperasi",
+      "type": "text",
+      "required": true,
+      "layout": { "x": 160, "y": 223, "anchor": "start", "font_size": 34 }
+    },
+    {
+      "key": "ik_kecamatan",
+      "label": "Kecamatan",
+      "placeholder": "{{ik_kecamatan}}",
+      "tag": "ik_kecamatan",
+      "type": "text",
+      "required": true,
+      "layout": { "x": 628, "y": 1542, "anchor": "start", "font_size": 30 }
+    },
+    {
+      "key": "produk_terpilih",
+      "label": "Produk",
+      "placeholder": "{{produk_terpilih}}",
+      "tag": "produk_terpilih",
+      "type": "text",
+      "required": true,
+      "layout": { "x": 90, "y": 315, "anchor": "start", "font_size": 48 }
+    },
+    {
+      "key": "harga_produk_terpilih",
+      "label": "Harga Produk",
+      "placeholder": "{{harga_produk_terpilih}}",
+      "tag": "harga_produk_terpilih",
+      "type": "text",
+      "required": true,
+      "layout": { "x": 232, "y": 1404, "anchor": "start", "font_size": 72 }
+    },
+    {
+      "key": "tagline",
+      "label": "Pesan Promo",
+      "placeholder": "{{tagline}}",
+      "type": "text",
+      "required": false,
+      "layout": { "x": 90, "y": 350, "anchor": "start", "font_size": 24 }
+    },
+    {
+      "key": "kontak",
+      "label": "Kontak / CTA",
+      "placeholder": "{{kontak}}",
+      "type": "text",
+      "required": false,
+      "layout": { "x": 190, "y": 1789, "anchor": "start", "font_size": 29 }
+    },
+    {
+      "key": "foto_produk",
+      "label": "Foto Produk",
+      "placeholder": "{{foto_produk}}",
+      "type": "image",
+      "required": true,
+      "layout": { "x": 110, "y": 430, "width": 860, "height": 760 }
+    }
+  ],
+  "form_sections": [
+    {
+      "title": "Informasi Koperasi",
+      "fields": ["ik_nama_koperasi", "ik_kecamatan"]
+    },
+    {
+      "title": "Produk Dipromosikan",
+      "fields": ["produk_terpilih", "harga_produk_terpilih", "tagline", "kontak"]
+    },
+    {
+      "title": "Foto",
+      "fields": ["foto_produk"]
+    }
+  ]
+}

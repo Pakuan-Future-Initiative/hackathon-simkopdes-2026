@@ -16,6 +16,7 @@ class TemplateAssetLoader {
 
   static const List<String> _templateAssetPaths = [
     'assets/templates/grand_opening_koperasi_a4.json',
+    'assets/templates/poster_produk_promo_ig_story.json',
   ];
 
   Future<List<AssetDesignTemplate>> loadAll() async {

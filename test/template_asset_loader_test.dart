@@ -26,10 +26,24 @@ void main() {
     expect(t.fields.first.key, 'nama_koperasi');
   });
 
-  test('kategori Sosial Media belum punya template', () async {
+  test('memuat template Promo Produk untuk kategori Sosial Media', () async {
     const loader = TemplateAssetLoader();
     final templates =
         await loader.loadByCategory(TemplateCategory.feedInstagram);
-    expect(templates, isEmpty);
+
+    expect(templates, hasLength(1));
+    final t = templates.first;
+    expect(t.templateId, 'poster_produk_promo_ig_story');
+    expect(t.templateName, 'Promo Produk (Instagram Story)');
+    expect(t.category, TemplateCategory.feedInstagram);
+    expect(t.canvas.width, 1080);
+    expect(t.canvas.height, 1920);
+    expect(
+      t.svgAsset,
+      'assets/templates/poster_produk_promo_ig_story.svg',
+    );
+    expect(t.fields, hasLength(7));
+    expect(t.fields.map((f) => f.key), contains('produk_terpilih'));
+    expect(t.fields.map((f) => f.key), contains('foto_produk'));
   });
 }
