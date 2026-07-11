@@ -1,0 +1,133 @@
+{
+  "schema": [
+    {
+      "label": "Nama Koperasi",
+      "kode_tag": "ik_nama_koperasi",
+      "tipe_input": "text",
+      "sumber_data": "single"
+    },
+    {
+      "label": "NIK Koperasi",
+      "kode_tag": "ik_nik_koperasi",
+      "tipe_input": "text",
+      "sumber_data": "single"
+    },
+    {
+      "label": "Desa",
+      "kode_tag": "ik_desa",
+      "tipe_input": "text",
+      "sumber_data": "single"
+    },
+    {
+      "label": "Kecamatan",
+      "kode_tag": "ik_kecamatan",
+      "tipe_input": "text",
+      "sumber_data": "single"
+    },
+    {
+      "label": "Manajer Koperasi",
+      "kode_tag": "ik_manajer_koperasi",
+      "tipe_input": "text",
+      "sumber_data": "single"
+    },
+    {
+      "label": "Jumlah Anggota",
+      "kode_tag": "ik_jumlah_anggota",
+      "tipe_input": "number",
+      "sumber_data": "single"
+    },
+    {
+      "label": "Anggota",
+      "kode_tag": "anggota_terpilih",
+      "tipe_input": "dropdown",
+      "sumber_data": "list",
+      "source_ref": "anggota",
+      "label_field": "nama_anggota",
+      "value_field": "id_anggota"
+    },
+    {
+      "label": "Jabatan Anggota",
+      "kode_tag": "jabatan_anggota_terpilih",
+      "tipe_input": "text",
+      "sumber_data": "derived",
+      "depends_on": "anggota_terpilih",
+      "source_ref": "anggota",
+      "lookup_key": "id_anggota",
+      "display_field": "jabatan_anggota",
+      "readonly": true
+    },
+    {
+      "label": "Produk",
+      "kode_tag": "produk_terpilih",
+      "tipe_input": "dropdown",
+      "sumber_data": "list",
+      "source_ref": "produk",
+      "label_field": "nama_produk",
+      "value_field": "id_produk"
+    },
+    {
+      "label": "Harga Produk",
+      "kode_tag": "harga_produk_terpilih",
+      "tipe_input": "number",
+      "sumber_data": "derived",
+      "depends_on": "produk_terpilih",
+      "source_ref": "produk",
+      "lookup_key": "id_produk",
+      "display_field": "harga_produk",
+      "readonly": true
+    }
+  ],
+  "data": {
+    "single": {
+      "ik_nama_koperasi": "Koperasi Merput Jagabaya",
+      "ik_nik_koperasi": "KOP-0941B0CD3749",
+      "ik_desa": "Jagabaya",
+      "ik_kecamatan": "Cimaung",
+      "ik_manajer_koperasi": "Wahyu Wibisana",
+      "ik_jumlah_anggota": 3
+    },
+    "anggota": [
+      {
+        "id_anggota": "anggota_1",
+        "nama_anggota": "Budi Santoso",
+        "jabatan_anggota": "Ketua"
+      },
+      {
+        "id_anggota": "anggota_2",
+        "nama_anggota": "Cecep Hidayat",
+        "jabatan_anggota": "Bendahara"
+      },
+      {
+        "id_anggota": "anggota_3",
+        "nama_anggota": "Siti Aminah",
+        "jabatan_anggota": "Sekretaris"
+      }
+    ],
+    "produk": [
+      {
+        "id_produk": "produk_1",
+        "nama_produk": "Beras Jagabaya",
+        "harga_produk": 65000
+      },
+      {
+        "id_produk": "produk_2",
+        "nama_produk": "Gula Aren",
+        "harga_produk": 25000
+      },
+      {
+        "id_produk": "produk_3",
+        "nama_produk": "Kopi Cimaung",
+        "harga_produk": 35000
+      },
+      {
+        "id_produk": "produk_4",
+        "nama_produk": "Madu Hutan",
+        "harga_produk": 45000
+      }
+    ]
+  },
+  "selected_values": {
+    "anggota_terpilih": "anggota_1",
+    "produk_terpilih": "produk_1"
+  }
+}

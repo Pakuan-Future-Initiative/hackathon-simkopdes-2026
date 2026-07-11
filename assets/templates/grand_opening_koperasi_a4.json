@@ -1,0 +1,116 @@
+{
+  "template_id": "grand_opening_koperasi_a4",
+  "template_name": "Poster Grand Opening Koperasi",
+  "category": "Poster",
+  "subcategory": "Grand Opening",
+  "unit_amatan": "koperasi",
+  "description": "Poster grand opening koperasi dengan foto koperasi, jenis usaha, produk unggulan, dan kontak.",
+  "svg_asset": "assets/templates/grand_opening_koperasi_a4.svg",
+  "thumbnail_asset": "assets/templates/thumbnails/grand_opening_koperasi_a4.png",
+  "canvas": {
+    "width": 1240,
+    "height": 1754,
+    "orientation": "portrait",
+    "output_size_label": "A4 Portrait"
+  },
+  "theme": {
+    "primary_color": "#095666"
+  },
+  "required_context": [
+    "koperasi_id"
+  ],
+  "fields": [
+    {
+      "key": "nama_koperasi",
+      "label": "Nama Koperasi",
+      "placeholder": "{{nama_koperasi}}",
+      "tag": "ik_nama_koperasi",
+      "type": "text",
+      "required": true,
+      "layout": { "x": 620, "y": 250, "anchor": "middle", "font_size": 66 }
+    },
+    {
+      "key": "kecamatan",
+      "label": "Kecamatan",
+      "placeholder": "{{kecamatan}}",
+      "tag": "ik_kecamatan",
+      "type": "text",
+      "required": true,
+      "layout": { "x": 620, "y": 305, "anchor": "middle", "font_size": 32 }
+    },
+    {
+      "key": "jenis_usaha",
+      "label": "Jenis Usaha",
+      "placeholder": "{{jenis_usaha}}",
+      "type": "text",
+      "required": true,
+      "layout": { "x": 620, "y": 368, "anchor": "middle", "font_size": 24 }
+    },
+    {
+      "key": "kontak",
+      "label": "Kontak",
+      "placeholder": "{{kontak}}",
+      "type": "text",
+      "required": true,
+      "layout": { "x": 620, "y": 1590, "anchor": "middle", "font_size": 24 }
+    },
+    {
+      "key": "produk_1",
+      "label": "Produk Unggulan 1",
+      "placeholder": "{{produk_1}}",
+      "tag": "produk_terpilih",
+      "type": "text",
+      "required": true,
+      "layout": { "x": 245, "y": 1147, "anchor": "start", "font_size": 26 }
+    },
+    {
+      "key": "produk_2",
+      "label": "Produk Unggulan 2",
+      "placeholder": "{{produk_2}}",
+      "type": "text",
+      "required": false,
+      "layout": { "x": 245, "y": 1217, "anchor": "start", "font_size": 26 }
+    },
+    {
+      "key": "produk_3",
+      "label": "Produk Unggulan 3",
+      "placeholder": "{{produk_3}}",
+      "type": "text",
+      "required": false,
+      "layout": { "x": 245, "y": 1287, "anchor": "start", "font_size": 26 }
+    },
+    {
+      "key": "foto_koperasi",
+      "label": "Foto Koperasi",
+      "placeholder": "{{foto_koperasi}}",
+      "type": "image",
+      "required": true,
+      "layout": { "x": 160, "y": 400, "width": 920, "height": 520 }
+    }
+  ],
+  "form_sections": [
+    {
+      "title": "Informasi Koperasi",
+      "fields": [
+        "nama_koperasi",
+        "kecamatan",
+        "jenis_usaha",
+        "kontak"
+      ]
+    },
+    {
+      "title": "Produk Unggulan",
+      "fields": [
+        "produk_1",
+        "produk_2",
+        "produk_3"
+      ]
+    },
+    {
+      "title": "Foto",
+      "fields": [
+        "foto_koperasi"
+      ]
+    }
+  ]
+}

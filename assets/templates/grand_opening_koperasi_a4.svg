@@ -1,0 +1,94 @@
+<svg width="1240" height="1754" viewBox="0 0 1240 1754" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1240" y2="1754" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4FBFA"></stop>
+      <stop offset="100%" stop-color="#E2F1EF"></stop>
+    </linearGradient>
+
+    <clipPath id="photoClip">
+      <rect x="160" y="400" width="920" height="520" rx="36" ry="36"></rect>
+    </clipPath>
+
+    <filter id="shadow" x="0" y="0" width="1240" height="1754" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#0B3F49" flood-opacity="0.12"></feDropShadow>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1240" height="1754" fill="url(#bgGrad)"></rect>
+
+  <!-- Top accent -->
+  <rect x="0" y="0" width="1240" height="26" fill="#095666"></rect>
+  <circle cx="1090" cy="120" r="135" fill="#0E6A7E" fill-opacity="0.08"></circle>
+  <circle cx="150" cy="180" r="100" fill="#0E6A7E" fill-opacity="0.08"></circle>
+
+  <!-- Main Card -->
+  <rect x="80" y="70" width="1080" height="1610" rx="40" fill="#FFFFFF" filter="url(#shadow)"></rect>
+
+  <!-- Header -->
+  <text x="620" y="170" text-anchor="middle" fill="#095666" font-size="38" font-family="Arial, sans-serif" font-weight="700" letter-spacing="2">
+    GRAND OPENING
+  </text>
+
+  <text x="620" y="250" text-anchor="middle" fill="#12343B" font-size="66" font-family="Arial, sans-serif" font-weight="800">
+    {{nama_koperasi}}
+  </text>
+
+  <text x="620" y="305" text-anchor="middle" fill="#4D6B72" font-size="32" font-family="Arial, sans-serif" font-weight="600">
+    Kecamatan {{kecamatan}}
+  </text>
+
+  <!-- Jenis Usaha Badge -->
+  <rect x="405" y="335" width="430" height="52" rx="26" fill="#E7F4F2"></rect>
+  <text x="620" y="368" text-anchor="middle" fill="#095666" font-size="24" font-family="Arial, sans-serif" font-weight="700">
+    {{jenis_usaha}}
+  </text>
+
+  <!-- Photo Frame -->
+  <rect x="160" y="400" width="920" height="520" rx="36" fill="#DDEEEE"></rect>
+  <image x="160" y="400" width="920" height="520" href="{{foto_koperasi}}" preserveAspectRatio="xMidYMid slice" clip-path="url(#photoClip)"></image>
+
+  <text x="620" y="680" text-anchor="middle" fill="#7A9297" font-size="24" font-family="Arial, sans-serif" font-weight="600">
+    Upload foto koperasi Anda di sini
+  </text>
+
+  <!-- Section title -->
+  <text x="620" y="1020" text-anchor="middle" fill="#095666" font-size="38" font-family="Arial, sans-serif" font-weight="800">
+    PRODUK UNGGULAN
+  </text>
+
+  <!-- Product Container -->
+  <rect x="150" y="1060" width="940" height="285" rx="30" fill="#F6FBFA" stroke="#D7E9E6" stroke-width="2"></rect>
+
+  <!-- Product 1 -->
+  <rect x="190" y="1115" width="860" height="46" rx="23" fill="#FFFFFF"></rect>
+  <circle cx="220" cy="1138" r="8" fill="#095666"></circle>
+  <text x="245" y="1147" fill="#12343B" font-size="26" font-family="Arial, sans-serif" font-weight="600">
+    {{produk_1}}
+  </text>
+
+  <!-- Product 2 -->
+  <rect x="190" y="1185" width="860" height="46" rx="23" fill="#FFFFFF"></rect>
+  <circle cx="220" cy="1208" r="8" fill="#095666"></circle>
+  <text x="245" y="1217" fill="#12343B" font-size="26" font-family="Arial, sans-serif" font-weight="600">
+    {{produk_2}}
+  </text>
+
+  <!-- Product 3 -->
+  <rect x="190" y="1255" width="860" height="46" rx="23" fill="#FFFFFF"></rect>
+  <circle cx="220" cy="1278" r="8" fill="#095666"></circle>
+  <text x="245" y="1287" fill="#12343B" font-size="26" font-family="Arial, sans-serif" font-weight="600">
+    {{produk_3}}
+  </text>
+
+  <!-- Highlight section -->
+  <rect x="150" y="1395" width="940" height="105" rx="28" fill="#095666"></rect>
+  <text x="620" y="1458" text-anchor="middle" fill="#FFFFFF" font-size="34" font-family="Arial, sans-serif" font-weight="700">
+    Hadir untuk Melayani &amp; Menguatkan Ekonomi Lokal
+  </text>
+
+  <!-- Contact -->
+  <text x="620" y="1590" text-anchor="middle" fill="#4D6B72" font-size="24" font-family="Arial, sans-serif" font-weight="600">
+    Kontak: {{kontak}}
+  </text>
+</svg>
