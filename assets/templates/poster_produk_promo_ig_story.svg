@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F766E"></stop>
+      <stop offset="55%" stop-color="#14B8A6"></stop>
+      <stop offset="100%" stop-color="#FDE68A"></stop>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"></stop>
+      <stop offset="100%" stop-color="#F8FAFC"></stop>
+    </linearGradient>
+    <linearGradient id="priceGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F97316"></stop>
+      <stop offset="100%" stop-color="#EF4444"></stop>
+    </linearGradient>
+    <linearGradient id="ctaGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"></stop>
+      <stop offset="100%" stop-color="#334155"></stop>
+    </linearGradient>
+    <clipPath id="productClip">
+      <rect x="110" y="430" width="860" height="760" rx="40" ry="40"></rect>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1080" height="1920" fill="url(#bgGrad)"></rect>
+
+  <!-- Decorative background shapes -->
+  <circle cx="120" cy="140" r="140" fill="#FFFFFF" opacity="0.08"></circle>
+  <circle cx="960" cy="220" r="190" fill="#FFFFFF" opacity="0.09"></circle>
+  <circle cx="920" cy="1660" r="180" fill="#FFFFFF" opacity="0.08"></circle>
+  <path d="M0 1420 C180 1360 330 1460 500 1410 C690 1355 860 1250 1080 1320 L1080 1920 L0 1920 Z" fill="#FFFFFF" opacity="0.07"></path>
+
+  <!-- Top promo pill -->
+  <rect x="90" y="70" width="320" height="64" rx="32" ry="32" fill="#FFFFFF" opacity="0.18"></rect>
+  <text x="250" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">PROMO PRODUK</text>
+
+  <!-- Header panel -->
+  <rect x="70" y="155" width="940" height="215" rx="34" ry="34" fill="#FFFFFF" opacity="0.95"></rect>
+
+  <circle cx="122" cy="214" r="20" fill="#14B8A6"></circle>
+  <path d="M112 214 L120 222 L133 208" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+
+  <text x="160" y="223" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#0F172A">{{ik_nama_koperasi}}</text>
+  <text x="160" y="263" font-family="Arial, sans-serif" font-size="24" font-weight="500" fill="#475569">Kecamatan {{ik_kecamatan}}</text>
+
+  <text x="90" y="315" font-family="Arial, sans-serif" font-size="48" font-weight="800" fill="#111827">{{produk_terpilih}}</text>
+  <text x="90" y="350" font-family="Arial, sans-serif" font-size="24" font-weight="500" fill="#334155">{{tagline}}</text>
+
+  <!-- Badge -->
+  <g transform="translate(865,145)">
+    <circle cx="0" cy="0" r="72" fill="#F43F5E"></circle>
+    <circle cx="0" cy="0" r="58" fill="#FB7185"></circle>
+    <text x="0" y="-4" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">PROMO</text>
+    <text x="0" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">HEMAT</text>
+  </g>
+
+  <!-- Product area -->
+  <rect x="110" y="430" width="860" height="760" rx="40" ry="40" fill="#E5E7EB"></rect>
+  <image x="110" y="430" width="860" height="760" href="{{foto_produk}}" preserveAspectRatio="xMidYMid slice" clip-path="url(#productClip)"></image>
+  <rect x="110" y="430" width="860" height="760" rx="40" ry="40" fill="none" stroke="#FFFFFF" stroke-width="8"></rect>
+
+  <!-- Product label -->
+  <rect x="140" y="458" width="255" height="56" rx="18" ry="18" fill="#0F172A" opacity="0.88"></rect>
+  <text x="268" y="494" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">PRODUK UNGGULAN</text>
+
+  <!-- Bottom info panel -->
+  <rect x="70" y="1235" width="940" height="545" rx="36" ry="36" fill="url(#panelGrad)"></rect>
+
+  <!-- Price card -->
+  <rect x="110" y="1280" width="860" height="150" rx="28" ry="28" fill="url(#priceGrad)"></rect>
+  <text x="150" y="1336" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#FFE4E6">HARGA SPESIAL</text>
+  <text x="150" y="1404" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF">Rp</text>
+  <text x="232" y="1404" font-family="Arial, sans-serif" font-size="72" font-weight="800" fill="#FFFFFF">{{harga_produk_terpilih}}</text>
+
+  <!-- Product name small card -->
+  <rect x="110" y="1460" width="410" height="130" rx="24" ry="24" fill="#ECFEFF"></rect>
+  <circle cx="150" cy="1512" r="22" fill="#14B8A6"></circle>
+  <path d="M140 1512 L148 1520 L161 1506" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"></path>
+  <text x="190" y="1498" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#0F172A">Nama Produk</text>
+  <text x="190" y="1542" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#0F172A">{{produk_terpilih}}</text>
+
+  <!-- Location small card -->
+  <rect x="550" y="1460" width="420" height="130" rx="24" ry="24" fill="#FFF7ED"></rect>
+  <circle cx="590" cy="1512" r="22" fill="#F97316"></circle>
+  <path d="M590 1499 C580 1499 572 1507 572 1518 C572 1531 590 1546 590 1546 C590 1546 608 1531 608 1518 C608 1507 600 1499 590 1499 Z" fill="#FFFFFF"></path>
+  <circle cx="590" cy="1518" r="4.5" fill="#F97316"></circle>
+  <text x="628" y="1498" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#7C2D12">Lokasi</text>
+  <text x="628" y="1542" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#7C2D12">{{ik_kecamatan}}</text>
+
+  <!-- Tagline card -->
+  <rect x="110" y="1618" width="860" height="92" rx="22" ry="22" fill="#F1F5F9"></rect>
+  <text x="140" y="1653" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#475569">Pesan Promo</text>
+  <text x="140" y="1687" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#0F172A">{{tagline}}</text>
+
+  <!-- CTA card -->
+  <rect x="110" y="1725" width="860" height="85" rx="24" ry="24" fill="url(#ctaGrad)"></rect>
+  <circle cx="155" cy="1768" r="19" fill="#22C55E"></circle>
+  <path d="M147 1768 L153 1774 L165 1762" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+  <text x="190" y="1757" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#E2E8F0">HUBUNGI / PESAN SEKARANG</text>
+  <text x="190" y="1789" font-family="Arial, sans-serif" font-size="29" font-weight="800" fill="#FFFFFF">{{kontak}}</text>
+
+  <!-- Footer -->
+  <text x="540" y="1868" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#FFFFFF" opacity="0.94">Dukung produk unggulan UMKM &amp; koperasi desa</text>
+</svg>
